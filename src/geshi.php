@@ -2643,7 +2643,7 @@ class GeSHi {
                             }
 
                             if($simple_escape < $next_escape_regexp_pos &&
-                                $simple_escape < $length &&
+                                $simple_escape + 1 < $length &&
                                 $simple_escape < $close_pos) {
                                 //The nexxt escape sequence is a simple one ...
                                 $es_pos = $simple_escape;
